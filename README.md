@@ -5,7 +5,7 @@ Archive and reference repository for BELL SYSTEM drain and floor-drain cleaning 
 ## Official links
 
 - [Drain cleaning service](https://bellsystem35.com/خدمة-تنظيف-بالوعات/)
-- [Drain cleaning areas guide](https://bellsystem35.com/تنظيف-بالوعات-المجاري-في-مناطق-الشارقة/)
+- [Drain cleaning areas guide](https://bellsystem35.com/2026/04/12/تنظيف-البالوعات-في-مناطق-الشارقة/)
 - [GitHub Pages drain-cleaning guide](https://bellsystem35.github.io/-24-BELL-SYSTEM/drain-cleaning-sharjah/)
 - [All sewerage services](https://bellsystem35.com/خدمة-صرف-صحي/)
 
